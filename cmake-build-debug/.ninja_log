@@ -1,0 +1,11 @@
+# ninja log v5
+1	196	7914070352345007	CMakeFiles/Firstcode.dir/main.c.obj	280f0a5fcaffd54e
+198	428	7914070354634741	Firstcode.exe	42bdbc908c22cfbe
+4	438	7914082633686569	CMakeFiles/Firstcode.dir/main.c.obj	280f0a5fcaffd54e
+439	701	7914082636291987	Firstcode.exe	42bdbc908c22cfbe
+4	196	7914086343205083	CMakeFiles/Firstcode.dir/main.c.obj	280f0a5fcaffd54e
+196	457	7914086345784329	Firstcode.exe	42bdbc908c22cfbe
+4	218	7914090352883845	CMakeFiles/Firstcode.dir/main.c.obj	280f0a5fcaffd54e
+219	473	7914090355431323	Firstcode.exe	42bdbc908c22cfbe
+4	195	7914094968307968	CMakeFiles/Firstcode.dir/main.c.obj	280f0a5fcaffd54e
+197	497	7914094971311536	Firstcode.exe	42bdbc908c22cfbe
