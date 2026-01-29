@@ -1,0 +1,3 @@
+C:/Users/am2-munir/CLionProjects/challenge/cmake-build-debug/CMakeFiles/challenge.dir
+C:/Users/am2-munir/CLionProjects/challenge/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/am2-munir/CLionProjects/challenge/cmake-build-debug/CMakeFiles/rebuild_cache.dir
